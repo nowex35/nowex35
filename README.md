@@ -37,6 +37,6 @@
 
 # Latest Articles
 <!-- BLOG-POST-LIST:START -->
-- [【MIXI】2025サマーインターン参加レポート！　～Dive into MIXI～](https://note.com/nowex35/n/n426d66bd01a2)
-- [【freee】2025サマーインターン参加レポート！　～会社の雰囲気がfreeeすぎる～](https://note.com/nowex35/n/ne918646fde32)
-- [【はてな】2025サマーインターン参加レポート！　～noteからでごめんなさい～](https://note.com/nowex35/n/n319d56c175cf)<!-- BLOG-POST-LIST:END -->
+- [ありえないドライブをした話](https://note.com/nowex35/n/nc69576dede76)
+- [Summer Camp in シリコンバレー &lpar;延泊編&rpar;](https://note.com/nowex35/n/ndacd28f98ba0)
+- [Summer Camp in シリコンバレー &lpar;後編&rpar;](https://note.com/nowex35/n/na22d1df7aa31)<!-- BLOG-POST-LIST:END -->
