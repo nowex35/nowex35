@@ -29,7 +29,7 @@
 | 60-0 | Looky | Naruhodo  |
 | :---: | :---: | :---: |
 | <a href="https://b60-0.com/"><img src="https://b60-0.com/og.png" alt="60-0" width="300"></a> | <a href="https://www.youtube.com/watch?v=VRqsyT9FsQg"><img src="https://img.youtube.com/vi/VRqsyT9FsQg/hqdefault.jpg" alt="Looky 紹介動画をYouTubeで見る" width="300"></a> | <a href="https://naruhodo.nowex35.com/"><img src="https://naruhodo.nowex35.com/assets/og.png" alt="Naruhodo" width="300"></a> |
-| 登録ユーザー2000人超、<br>総プレイ時間20000時間超え | 筑波大学CampusOJTで作成した<br>バーチャル試着アプリ | AI翻訳内蔵PDFビューワー |
+| 登録ユーザー3000人超、<br>総プレイ時間20000時間超え | 筑波大学CampusOJTで作成した<br>バーチャル試着アプリ | AI翻訳内蔵PDFビューワー |
 
 # Interests
 `データベース` `データストリーム` `パフォーマンスチューニング` <br/>
