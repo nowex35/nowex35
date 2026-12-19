@@ -21,8 +21,8 @@
   
 * **ハッカソン**
   * X Hackason[Xtraveler] - **2nd Place** (Mar 2024)
-  * Mistral AI Worldwide Hackathon — **Japan Edition** | Selected Participant (Mar 2026)
-  * CYCOMPE 2026 -- **10th prize** (Dec 2026)
+  * Mistral AI Worldwide Hackathon[Mistral] — **Japan Edition** | Selected Participant (Mar 2026)
+  * CYCOMPE 2026[CyberAgent] -- **10th prize** (Dec 2026)
 
 
 # Services
